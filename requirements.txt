@@ -1,0 +1,10 @@
+djitellopy
+ultralytics
+numpy==1.23.5
+onnx
+python-dotenv
+
+# 아래 항목은 requirements.txt로 설치되지 않고, setup/ 스크립트에서
+# 소스 빌드로 별도 설치합니다 (Jetson Xavier + PyTorch 1.12 호환):
+#   - torchvision==0.13.0   -> setup/03_build_torchvision.sh
+#   - opencv-python (CUDA)  -> setup/04_build_opencv_cuda.sh
